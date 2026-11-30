@@ -1,0 +1,1032 @@
+{
+  "@@locale": "en",
+  "appName": "Van Sales",
+  "ok": "OK",
+  "cancel": "Cancel",
+  "save": "Save",
+  "close": "Close",
+  "done": "Done",
+  "retry": "Retry",
+  "discard": "Discard",
+  "delete": "Delete",
+  "add": "Add",
+  "edit": "Edit",
+  "yes": "Yes",
+  "no": "No",
+  "back": "Back",
+  "next": "Next",
+  "continueLabel": "Continue",
+  "confirm": "Confirm",
+  "search": "Search",
+  "loading": "Loading…",
+  "none": "None",
+  "optional": "Optional",
+  "required": "Required",
+  "settings": "Settings",
+  "somethingWentWrong": "Something went wrong. Please try again.",
+  "trackingNotificationTitle": "Van Sales is sharing your location",
+  "trackingNotificationText": "Your route is shared with your supervisor while you work.",
+  "sessionExpiredNotice": "Your session expired. Sign in again; your pending changes are kept.",
+  "today": "Today",
+  "tomorrow": "Tomorrow",
+  "yesterday": "Yesterday",
+  "distanceMeters": "{value} m",
+  "@distanceMeters": {
+    "placeholders": {
+      "value": {
+        "type": "String"
+      }
+    }
+  },
+  "distanceKilometers": "{value} km",
+  "@distanceKilometers": {
+    "placeholders": {
+      "value": {
+        "type": "String"
+      }
+    }
+  },
+  "durationMinutes": "{count} min",
+  "@durationMinutes": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "durationHours": "{count} h",
+  "@durationHours": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "durationHoursMinutes": "{hours} h {minutes} min",
+  "@durationHoursMinutes": {
+    "placeholders": {
+      "hours": {
+        "type": "int"
+      },
+      "minutes": {
+        "type": "int"
+      }
+    }
+  },
+  "justNow": "just now",
+  "minutesAgo": "{count} min ago",
+  "@minutesAgo": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "hoursAgo": "{count} h ago",
+  "@hoursAgo": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "daysAgo": "{count} d ago",
+  "@daysAgo": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "online": "Online",
+  "offline": "Offline",
+  "offlinePending": "Offline · {count, plural, =1{1 pending} other{{count} pending}}",
+  "@offlinePending": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "pendingChanges": "{count, plural, =1{1 to send} other{{count} to send}}",
+  "@pendingChanges": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "syncing": "Syncing…",
+  "syncFailed": "Sync failed",
+  "syncDone": "Synced",
+  "syncIssuesCount": "{count, plural, =1{1 sync issue} other{{count} sync issues}}",
+  "@syncIssuesCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "syncStatusTitle": "Synchronisation",
+  "connection": "Connection",
+  "waitingToSend": "Waiting to be sent",
+  "lastSync": "Last sync",
+  "never": "Never",
+  "lastError": "Last error",
+  "syncNow": "Sync now",
+  "call": "Call",
+  "whatsapp": "WhatsApp",
+  "sms": "SMS",
+  "email": "Email",
+  "navigate": "Navigate",
+  "navigateWith": "Navigate with",
+  "noCoordinates": "This customer has no map position.",
+  "notes": "Notes",
+  "history": "History",
+  "share": "Share",
+  "signature": "Signature",
+  "signHere": "Sign here",
+  "signatureInstruction": "Ask the customer to sign with a finger.",
+  "signerName": "Name of the signer",
+  "signerNameRequired": "Enter the name of the signer.",
+  "signatureEmpty": "Please sign first.",
+  "saveSignature": "Save signature",
+  "clear": "Clear",
+  "scan": "Scan",
+  "enterCodeManually": "Enter a code manually",
+  "torch": "Torch",
+  "cameraUnavailable": "The camera is not available. Type the code below or search the catalog.",
+  "takePhoto": "Take photo",
+  "chooseFromGallery": "Gallery",
+  "loginSubtitle": "Sign in with your salesman account",
+  "serverAddress": "Server address",
+  "serverAddressInvalid": "Enter a valid address, e.g. https://odoo.example.com",
+  "loginField": "Email or login",
+  "password": "Password",
+  "signIn": "Sign in",
+  "loginInvalid": "Wrong login or password.",
+  "loginNetworkError": "Cannot reach the server. Check the address and your connection.",
+  "loginTimeout": "The server did not answer in time. Try again.",
+  "loginServerNotFound": "This address is not a Van Sales server.",
+  "settingsGeneral": "General",
+  "settingsSync": "Synchronisation",
+  "settingsData": "Data",
+  "language": "Language",
+  "languageSystem": "Same as phone",
+  "appearance": "Appearance",
+  "themeLight": "Light",
+  "themeDark": "Dark",
+  "neverSynced": "Not synced yet",
+  "lastSyncAt": "Last sync: {date}",
+  "@lastSyncAt": {
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "syncIssues": "Sync issues",
+  "waitingChanges": "{count, plural, =0{Nothing waiting to be sent} =1{1 change waiting to be sent} other{{count} changes waiting to be sent}}",
+  "@waitingChanges": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "tracking": "Location tracking",
+  "trackingDiagnostics": "Tracking diagnostics",
+  "trackingModeOff": "Off",
+  "trackingModeOnJob": "Only during visits",
+  "trackingModeOnShift": "During work hours",
+  "clearLocalData": "Clear local data",
+  "clearLocalDataHint": "Removes customers, products, receipts and the stock stored on this phone",
+  "clearLocalDataConfirm": "All data stored on this phone will be deleted and downloaded again. Continue?",
+  "clearLocalDataBlocked": "{count, plural, =1{1 change has not been sent to the server yet.} other{{count} changes have not been sent to the server yet.}} Clearing now deletes them for good.",
+  "@clearLocalDataBlocked": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "clearAnyway": "Delete anyway",
+  "localDataCleared": "Local data cleared.",
+  "debugSection": "Developer",
+  "simulateOffline": "Simulate offline",
+  "simulateOfflineHint": "Debug builds only: every request fails like a lost connection",
+  "about": "About",
+  "appVersion": "App version",
+  "server": "Server",
+  "openSourceLicenses": "Open source licences",
+  "signOut": "Sign out",
+  "signOutConfirm": "Sign out and remove the data stored on this phone?",
+  "signOutPendingWarning": "{count, plural, =1{1 change has not been sent yet.} other{{count} changes have not been sent yet.}} Signing out deletes them. Sync first if you can.",
+  "@signOutPendingWarning": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "signOutAnyway": "Sign out anyway",
+  "noSyncIssues": "No sync issues",
+  "noSyncIssuesMessage": "Everything you did on this phone was accepted by the server.",
+  "syncIssuesIntro": "The server did not accept these items. Retry them, or discard them. Discarding a sale or payment that already happened removes its effect on stock, balance and cash.",
+  "statusRejected": "Rejected",
+  "statusConflict": "Conflict",
+  "issueRecorded": "Done on the phone at {date}",
+  "@issueRecorded": {
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "codeNotAllowed": "Not allowed.",
+  "codeNotFound": "Not found on the server.",
+  "codeInvalidPayload": "The server could not read this change.",
+  "codeTooManyAttempts": "Failed too many times.",
+  "trackingStatus": "Tracking",
+  "trackingRunning": "Tracking is running",
+  "trackingStopped": "Tracking is not running",
+  "trackingRecording": "Points are stored and sent to your supervisor",
+  "trackingIdleOff": "Tracking is switched off by your company.",
+  "trackingIdleOutsideHours": "Outside of work hours.",
+  "trackingIdleNoPermission": "Location permission is missing.",
+  "trackingIdleServiceOff": "Location services are switched off on the phone.",
+  "trackingIdleSignedOut": "Sign in to start.",
+  "trackingMode": "Mode",
+  "workHours": "Work hours",
+  "trackingIntervals": "Interval (moving / still)",
+  "trackingIntervalsValue": "{moving} s / {idle} s",
+  "@trackingIntervalsValue": {
+    "placeholders": {
+      "moving": {
+        "type": "int"
+      },
+      "idle": {
+        "type": "int"
+      }
+    }
+  },
+  "locationPermission": "Location permission",
+  "accessAlways": "Always",
+  "accessWhileInUse": "While using the app",
+  "accessDenied": "Denied",
+  "accessDeniedForever": "Denied (change in phone settings)",
+  "accessServiceDisabled": "Location services off",
+  "accessNotDetermined": "Not asked yet",
+  "battery": "Battery",
+  "lowBatteryMode": "low battery mode",
+  "lastFix": "Last position",
+  "lastPointStored": "Last point stored",
+  "pointsQueued": "Points waiting to be sent",
+  "lastSend": "Last upload",
+  "sendNow": "Send now",
+  "trackingSent": "{count, plural, =0{Nothing to send} =1{1 point sent} other{{count} points sent}}",
+  "@trackingSent": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "enableLocation": "Allow location access",
+  "privacy": "Privacy",
+  "locationRationaleTitle": "Share your location while you work",
+  "locationRationaleBody": "Van Sales uses your location to check that you are at the customer before a visit and so your supervisor can follow the route.",
+  "locationAlwaysHint": "For tracking in the background choose “Always” when the phone asks.",
+  "allowLocation": "Allow location",
+  "notNow": "Not now",
+  "locationDeniedMessage": "Location was not allowed. You can change this later in Settings.",
+  "locationBlocked": "Location is blocked for this app. Open the phone settings to allow it.",
+  "offlineRefreshHint": "You are offline. Changes are saved and will be sent when the connection is back.",
+  "locationReasonNavigate": "Directions and distance to every customer",
+  "loginNoVan": "No van is assigned to this account. Ask your supervisor.",
+  "loginNotSalesman": "This account is not a van salesman.",
+  "trackingIdleNoVisit": "Waiting for a visit to start.",
+  "locationReasonVisits": "Check that you are at the customer when a visit starts",
+  "locationReasonRoute": "Let your supervisor follow the route on the map",
+  "noticeSyncIssue": "Something could not be sent. See Settings > Sync issues.",
+  "noticeFlagged": "The server flagged a document for your supervisor (price, stock or credit).",
+  "noticeLoadReady": "A new load is waiting for you.",
+  "tabToday": "Today",
+  "tabRoute": "Route",
+  "tabStock": "Stock",
+  "tabReceipts": "Receipts",
+  "greeting": "Hello, {name}",
+  "@greeting": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "open": "Open",
+  "phone": "Phone",
+  "street": "Street",
+  "city": "City",
+  "photo": "Photo",
+  "quantity": "Quantity",
+  "sign": "Sign",
+  "redo": "Redo",
+  "submit": "Submit",
+  "choose": "Choose",
+  "total": "Total",
+  "tax": "Tax",
+  "untaxed": "Untaxed",
+  "unitPrice": "Unit price",
+  "lineTotal": "Line total",
+  "noteOptional": "Note (optional)",
+  "reference": "Reference",
+  "referenceRequired": "Enter the payment reference.",
+  "openSettings": "Open settings",
+  "print": "Print",
+  "reprint": "Reprint",
+  "receipt": "Receipt",
+  "receipts": "Receipts",
+  "documentNotFound": "Document not found",
+  "customers": "Customers",
+  "customerName": "Customer name",
+  "customerNotFound": "Customer not found",
+  "searchCustomers": "Search customers",
+  "searchProducts": "Search name, code or barcode",
+  "searchReceipts": "Search receipts",
+  "noCustomersFound": "No customer found",
+  "noCustomersFoundHint": "Try another name, code or phone number.",
+  "onTodaysRoute": "On today's route",
+  "chipAll": "All",
+  "chipLastSold": "Last sold",
+  "dayNotStarted": "Day not started",
+  "dayNotStartedMessage": "Review your loads, then start the day.",
+  "dayOpen": "Day open",
+  "dayOpenMessage": "Visit your customers. Everything works offline.",
+  "dayClosed": "Day closed",
+  "dayClosedMessage": "The settlement was submitted. New sales are blocked until tomorrow.",
+  "dayClosedReadOnly": "The day is closed (settlement submitted): sales, returns and collections are blocked until tomorrow.",
+  "startDay": "Start the day",
+  "endOfDay": "End of day",
+  "viewSettlement": "View settlement",
+  "loadsWaitingTitle": "Loads waiting: {count}",
+  "@loadsWaitingTitle": {
+    "placeholders": {
+      "count": {
+        "type": "String"
+      }
+    }
+  },
+  "loadsWaitingMessage": "The warehouse loaded your van. Check what you received and accept it.",
+  "reviewLoads": "Review loads",
+  "todaysRoute": "Today's route",
+  "visitsOf": "{done} of {total} visits",
+  "@visitsOf": {
+    "placeholders": {
+      "done": {
+        "type": "String"
+      },
+      "total": {
+        "type": "String"
+      }
+    }
+  },
+  "strikeRateValue": "Strike rate {value}",
+  "@strikeRateValue": {
+    "placeholders": {
+      "value": {
+        "type": "String"
+      }
+    }
+  },
+  "kpiSales": "Sales ({count})",
+  "@kpiSales": {
+    "placeholders": {
+      "count": {
+        "type": "String"
+      }
+    }
+  },
+  "kpiCollections": "Collected",
+  "kpiStrikeRate": "Strike rate",
+  "kpiLinesPerCall": "Lines per call",
+  "kpiCreditGiven": "Credit given",
+  "kpiVanStockValue": "Van stock value",
+  "kpiReturns": "Returns ({count})",
+  "@kpiReturns": {
+    "placeholders": {
+      "count": {
+        "type": "String"
+      }
+    }
+  },
+  "kpiBookings": "Bookings ({count})",
+  "@kpiBookings": {
+    "placeholders": {
+      "count": {
+        "type": "String"
+      }
+    }
+  },
+  "routeMap": "Route map",
+  "unplannedVisit": "Unplanned visit",
+  "startUnplannedVisit": "Start unplanned visit",
+  "emptyRouteTitle": "No visits planned today",
+  "emptyRouteMessage": "Pull down to refresh the plan.",
+  "statusToVisit": "To visit",
+  "statusVisiting": "Visiting",
+  "statusVisited": "Visited",
+  "statusNoSale": "No sale",
+  "statusClosed": "Closed",
+  "statusSkipped": "Skipped",
+  "blockedShort": "Blocked",
+  "balanceShort": "Balance {value}",
+  "@balanceShort": {
+    "placeholders": {
+      "value": {
+        "type": "String"
+      }
+    }
+  },
+  "startVisit": "Start visit",
+  "endVisit": "End visit",
+  "visitEnded": "Visit ended",
+  "newSale": "New sale",
+  "newBooking": "Booking",
+  "newReturn": "Return",
+  "collectPayment": "Collect payment",
+  "openInvoices": "Open invoices",
+  "noOpenInvoices": "No open invoices.",
+  "lastDocuments": "Last documents",
+  "noDocumentsYet": "Nothing yet.",
+  "dueOn": "Due {date}",
+  "@dueOn": {
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "daysOverdue": "{days} d overdue",
+  "@daysOverdue": {
+    "placeholders": {
+      "days": {
+        "type": "String"
+      }
+    }
+  },
+  "creditPosition": "Credit position",
+  "creditCashOnly": "Cash only",
+  "creditSoft": "Soft limit",
+  "creditHard": "Hard limit",
+  "balance": "Balance",
+  "overdue": "Overdue",
+  "pdcPending": "PDC pending",
+  "creditLimit": "Credit limit",
+  "creditUsage": "{used} of {limit}",
+  "@creditUsage": {
+    "placeholders": {
+      "used": {
+        "type": "String"
+      },
+      "limit": {
+        "type": "String"
+      }
+    }
+  },
+  "overdueDaysRule": "Oldest invoice {days} days overdue (credit stops after {limit})",
+  "@overdueDaysRule": {
+    "placeholders": {
+      "days": {
+        "type": "String"
+      },
+      "limit": {
+        "type": "String"
+      }
+    }
+  },
+  "customerBlocked": "Customer blocked",
+  "customerBlockedMessage": "Credit sales are not allowed for this customer. Cash sales are still possible.",
+  "newCustomerPending": "New customer, not sent yet",
+  "visitProductive": "Productive visit",
+  "visitProductiveMessage": "A sale was made on this visit.",
+  "outcomeNoSale": "No sale",
+  "outcomeClosed": "Shop closed",
+  "outcomeSkipped": "Skipped",
+  "noSaleReason": "Reason",
+  "visitAlreadyOpenTitle": "A visit is already open",
+  "visitAlreadyOpenMessage": "End the visit at {name} before starting another one.",
+  "@visitAlreadyOpenMessage": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "openVisit": "Open visit",
+  "checkingLocation": "Checking your location…",
+  "startingVisit": "Starting the visit…",
+  "geoTooFarTitle": "You are not at the customer",
+  "geoTooFarMessage": "Move closer to {name} to start the visit.",
+  "@geoTooFarMessage": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "geoDistanceAway": "away",
+  "geoAllowedRadius": "allowed",
+  "geoAccuracyTitle": "GPS signal too weak",
+  "geoAccuracyMessage": "Accuracy is ±{accuracy} m, but at most {max} m is needed. Go outside or wait a moment, then retry.",
+  "@geoAccuracyMessage": {
+    "placeholders": {
+      "accuracy": {
+        "type": "String"
+      },
+      "max": {
+        "type": "String"
+      }
+    }
+  },
+  "geoAccuracyValue": "GPS accuracy ±{value} m",
+  "@geoAccuracyValue": {
+    "placeholders": {
+      "value": {
+        "type": "String"
+      }
+    }
+  },
+  "geoNoGpsTitle": "Location not available",
+  "geoNoGpsMessage": "The phone could not find your position. Check that GPS is on and retry.",
+  "geoNoPermissionMessage": "Location is switched off or not allowed for this app. Allow it in the phone settings.",
+  "locationUnavailable": "Location not available",
+  "supervisorOverride": "Supervisor override",
+  "overrideExplain": "Only if the customer is really here and the GPS is wrong. Your reason is recorded and your supervisor is told.",
+  "overrideReason": "Reason (required)",
+  "overrideReasonHint": "e.g. shop is inside a mall, GPS drifts",
+  "overrideReasonRequired": "Enter the reason for the override.",
+  "startWithOverride": "Start with override",
+  "basket": "Basket",
+  "bookingBasket": "Booking basket",
+  "viewBasket": "View basket",
+  "viewReturnBasket": "View return",
+  "addToBasket": "Add to basket",
+  "addProducts": "Add products",
+  "productAdded": "{name} added",
+  "@productAdded": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "noProductsFound": "No product found",
+  "noProductsFoundHint": "Try another search or category.",
+  "inVan": "{qty} in van",
+  "@inVan": {
+    "placeholders": {
+      "qty": {
+        "type": "String"
+      }
+    }
+  },
+  "stockZero": "Out of stock",
+  "stockLow": "Low",
+  "stockOk": "In stock",
+  "outOfStock": "{name} is out of stock in the van.",
+  "@outOfStock": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "stockBlocked": "Not enough stock in the van. Available: {qty}.",
+  "@stockBlocked": {
+    "placeholders": {
+      "qty": {
+        "type": "String"
+      }
+    }
+  },
+  "basketOverStock": "Some quantities are more than the van holds. Reduce them to continue.",
+  "inBasketQty": "{qty} in basket",
+  "@inBasketQty": {
+    "placeholders": {
+      "qty": {
+        "type": "String"
+      }
+    }
+  },
+  "lastSoldQty": "Last: {qty} {uom}",
+  "@lastSoldQty": {
+    "placeholders": {
+      "qty": {
+        "type": "String"
+      },
+      "uom": {
+        "type": "String"
+      }
+    }
+  },
+  "unitOfMeasure": "Unit of measure",
+  "maxAvailable": "Max available: {qty}",
+  "@maxAvailable": {
+    "placeholders": {
+      "qty": {
+        "type": "String"
+      }
+    }
+  },
+  "scanProduct": "Scan product",
+  "scanAdded": "{name} · {uom} · qty {qty}",
+  "@scanAdded": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      },
+      "uom": {
+        "type": "String"
+      },
+      "qty": {
+        "type": "String"
+      }
+    }
+  },
+  "scanDone": "Done ({count} items)",
+  "@scanDone": {
+    "placeholders": {
+      "count": {
+        "type": "String"
+      }
+    }
+  },
+  "unknownBarcode": "Unknown code: {code}",
+  "@unknownBarcode": {
+    "placeholders": {
+      "code": {
+        "type": "String"
+      }
+    }
+  },
+  "clearBasket": "Clear basket",
+  "clearBasketConfirm": "Remove all lines from the basket?",
+  "basketEmptyTitle": "The basket is empty",
+  "basketEmptyMessage": "Add products from the catalog or scan their barcode.",
+  "addDiscount": "Add discount",
+  "discountValue": "Discount {value}%",
+  "@discountValue": {
+    "placeholders": {
+      "value": {
+        "type": "String"
+      }
+    }
+  },
+  "discountPercent": "Discount (%)",
+  "discountMax": "At most {max}%",
+  "@discountMax": {
+    "placeholders": {
+      "max": {
+        "type": "String"
+      }
+    }
+  },
+  "discountTooHigh": "The discount is above the allowed maximum.",
+  "priceEditNotAllowed": "Editing prices is not allowed.",
+  "checkout": "Checkout",
+  "confirmBooking": "Confirm order",
+  "confirmSale": "Confirm sale",
+  "totalToPay": "Total to pay",
+  "totalBreakdown": "{untaxed} + tax {tax}",
+  "@totalBreakdown": {
+    "placeholders": {
+      "untaxed": {
+        "type": "String"
+      },
+      "tax": {
+        "type": "String"
+      }
+    }
+  },
+  "payFullCash": "Full cash",
+  "payOnCredit": "On credit",
+  "fillRemaining": "Fill the remaining amount",
+  "paidNow": "Paid now",
+  "pdcAmount": "Post-dated check",
+  "onCredit": "On credit",
+  "changeToGive": "Change to give",
+  "balanceBefore": "Balance before",
+  "balanceAfterSale": "Balance after this sale",
+  "creditBlockedTitle": "Credit not allowed",
+  "creditBlockedCashHint": "The customer can still pay in cash or by another mode.",
+  "creditWarningTitle": "Credit warning",
+  "creditWarningConfirm": "The sale is recorded and your supervisor will be told. Continue?",
+  "confirmAnyway": "Continue anyway",
+  "creditReasonDisabled": "Credit sales are switched off by your company.",
+  "creditReasonCashOnly": "This customer is cash only.",
+  "creditReasonBlocked": "This customer is blocked.",
+  "creditReasonOverdue": "The customer has invoices overdue for too long.",
+  "creditReasonLimit": "The credit limit would be exceeded.",
+  "paymentsExceedTotal": "The payments are more than the total.",
+  "customerSignatureRequired": "Customer signature required",
+  "signatureRequiredForSale": "The customer must sign this sale.",
+  "signatureSaved": "Signature saved",
+  "pdcTitle": "Post-dated check",
+  "pdcExplain": "The check is not cash: the invoice stays open until the check clears.",
+  "pdcDetailsMissing": "Check details missing",
+  "pdcAddDetails": "Check details",
+  "pdcCheckNumberRequired": "Enter the check number and date.",
+  "pdcPhotoRequired": "Take a photo of the check.",
+  "pdcNotCashHint": "Post-dated checks are not counted as cash.",
+  "checkNumber": "Check no.",
+  "bankName": "Bank",
+  "checkDate": "Check date",
+  "checkPhoto": "Photo of the check",
+  "returnBasket": "Return",
+  "returnEmptyTitle": "Nothing to return yet",
+  "returnEmptyMessage": "Add the products the customer gives back. Tip: use Last sold to pick from earlier sales.",
+  "returnReason": "Reason",
+  "returnReasonRequired": "Choose a reason for every line.",
+  "returnPhotoRequired": "A photo is required for this reason.",
+  "returnPhotoRequiredLabel": "Photo (required)",
+  "returnGoesToVan": "Goes back to the van stock",
+  "returnGoesToQuarantine": "Damaged: goes to quarantine, not to the van",
+  "returnGoesToQuarantineExpired": "Expired: goes to quarantine, not to the van",
+  "expiryDate": "Expiry date",
+  "returnSettlement": "How is the customer compensated?",
+  "creditNote": "Credit note",
+  "cashRefund": "Cash refund",
+  "creditNoteHint": "The amount is deducted from the customer balance.",
+  "cashRefundHint": "You give the money back from your cash; it is deducted from the expected cash.",
+  "returnTotal": "Return total",
+  "confirmReturn": "Confirm return",
+  "totalDue": "Total due",
+  "paymentMode": "Payment mode",
+  "amountReceived": "Amount received",
+  "payAll": "Pay everything",
+  "allocateTo": "Apply to",
+  "oldestFirst": "Oldest first",
+  "chooseInvoices": "Choose invoices",
+  "noOpenInvoicesToCollect": "This customer has no open invoice. The payment is kept as customer credit.",
+  "unallocatedCredit": "{amount} stays as customer credit.",
+  "@unallocatedCredit": {
+    "placeholders": {
+      "amount": {
+        "type": "String"
+      }
+    }
+  },
+  "balanceAfterPayment": "Balance after this payment: {amount}",
+  "@balanceAfterPayment": {
+    "placeholders": {
+      "amount": {
+        "type": "String"
+      }
+    }
+  },
+  "recordPayment": "Record payment",
+  "modeCash": "Cash",
+  "modeDigital": "Digital",
+  "modePdc": "Post-dated checks",
+  "loads": "Loads",
+  "noLoadsTitle": "No loads",
+  "noLoadsMessage": "When the warehouse loads your van, the load shows up here.",
+  "loadPending": "Waiting",
+  "loadAccepted": "Accepted",
+  "loadDisputed": "Disputed",
+  "loadLines": "{count} lines",
+  "@loadLines": {
+    "placeholders": {
+      "count": {
+        "type": "String"
+      }
+    }
+  },
+  "loadReviewHint": "Count what is really in the van. Change the received quantity where it differs.",
+  "markAllCorrect": "All correct",
+  "expectedQty": "Expected: {qty}",
+  "@expectedQty": {
+    "placeholders": {
+      "qty": {
+        "type": "String"
+      }
+    }
+  },
+  "differenceQty": "Difference {qty}",
+  "@differenceQty": {
+    "placeholders": {
+      "qty": {
+        "type": "String"
+      }
+    }
+  },
+  "loadDifferences": "{count} differences",
+  "@loadDifferences": {
+    "placeholders": {
+      "count": {
+        "type": "String"
+      }
+    }
+  },
+  "loadDifferencesHint": "The load will be accepted as disputed and your supervisor will check it.",
+  "acceptLoad": "Accept load",
+  "acceptWithDifferences": "Accept with differences",
+  "signToAccept": "Sign to accept the load",
+  "loadSignatureRequired": "Your signature is required to accept the load.",
+  "loadAcceptedOk": "Load accepted. The stock is updated.",
+  "loadAcceptedDisputed": "Load accepted with differences. Your supervisor will check it.",
+  "vanStock": "Van stock",
+  "filterInStock": "In stock",
+  "filterLow": "Low",
+  "filterZero": "Out",
+  "stockSkus": "Products in van",
+  "stockValue": "Stock value",
+  "stepSummary": "Summary",
+  "stepCount": "Stock",
+  "stepCash": "Cash",
+  "stepSign": "Sign",
+  "summarySales": "Sales of the day",
+  "summaryVisits": "Visits finished",
+  "summaryCollected": "Collected",
+  "creditGiven": "Credit given",
+  "cashRefunds": "Cash refunds",
+  "expectedCash": "Expected cash",
+  "expectedCashBreakdown": "Cash received {cash}, refunds {refunds}",
+  "@expectedCashBreakdown": {
+    "placeholders": {
+      "cash": {
+        "type": "String"
+      },
+      "refunds": {
+        "type": "String"
+      }
+    }
+  },
+  "settlementUnsynced": "{count} documents are not sent to the server yet. They will be sent with the settlement.",
+  "@settlementUnsynced": {
+    "placeholders": {
+      "count": {
+        "type": "String"
+      }
+    }
+  },
+  "countProgress": "{done} of {total} counted",
+  "@countProgress": {
+    "placeholders": {
+      "done": {
+        "type": "String"
+      },
+      "total": {
+        "type": "String"
+      }
+    }
+  },
+  "fillExpected": "Same as expected",
+  "counted": "Counted",
+  "countScanned": "{name} +1",
+  "@countScanned": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "countIncomplete": "Count every product before submitting.",
+  "countNothingTitle": "No stock to count",
+  "countNothingMessage": "The van is empty and nothing was sold today.",
+  "stockVarianceShort": "Short: {value}",
+  "@stockVarianceShort": {
+    "placeholders": {
+      "value": {
+        "type": "String"
+      }
+    }
+  },
+  "stockVarianceOver": "Over: {value}",
+  "@stockVarianceOver": {
+    "placeholders": {
+      "value": {
+        "type": "String"
+      }
+    }
+  },
+  "stockVarianceNet": "Stock variance",
+  "stockLinesCounted": "Lines counted",
+  "cashHandedOver": "Cash handed over",
+  "cashVariance": "Cash variance",
+  "cashVarianceNone": "Cash matches",
+  "cashVarianceShort": "Cash is short",
+  "cashVarianceOver": "Cash is over",
+  "denominationCounter": "Count the notes and coins",
+  "settlementReview": "Review",
+  "enforceEmptyVanInfo": "Your company empties the van at the end of the day: the unsold stock is transferred back to the warehouse by your supervisor.",
+  "signToSubmit": "Sign to submit",
+  "settlementLockHint": "After you submit, new sales are blocked until tomorrow, unless your supervisor rejects the settlement.",
+  "submitSettlement": "Submit settlement",
+  "submitSettlementTitle": "Submit the settlement?",
+  "submitSettlementConfirm": "The day will be closed on this phone.",
+  "settlementSubmitted": "Submitted",
+  "settlementSubmittedMessage": "Your supervisor has your settlement and will approve it.",
+  "settlementApproved": "Approved",
+  "settlementApprovedMessage": "The supervisor approved your settlement. Well done.",
+  "settlementRejectedMessage": "The supervisor rejected the settlement. The day is open again: fix it and submit again.",
+  "settlementWaitingSync": "Waiting to be sent",
+  "settlementWaitingSyncMessage": "The settlement is saved and will be sent as soon as there is a connection.",
+  "settlementNumber": "Settlement",
+  "supervisorNote": "Supervisor note",
+  "filterSales": "Sales",
+  "filterReturns": "Returns",
+  "filterCollections": "Collections",
+  "filterUnsynced": "Not sent",
+  "noReceiptsTitle": "No receipts yet",
+  "noReceiptsMessage": "Sales, returns and collections you make appear here.",
+  "docSale": "Sale",
+  "docBooking": "Booking",
+  "docReturn": "Return",
+  "docCollection": "Collection",
+  "statusSynced": "Sent",
+  "statusWaitingToSync": "Waiting to send",
+  "invoiceNumberValue": "Invoice no. {number}",
+  "@invoiceNumberValue": {
+    "placeholders": {
+      "number": {
+        "type": "String"
+      }
+    }
+  },
+  "shareAsImage": "Share as image",
+  "shareAsPdf": "Share as PDF",
+  "printing": "Printing on {device}…",
+  "@printing": {
+    "placeholders": {
+      "device": {
+        "type": "String"
+      }
+    }
+  },
+  "printedOk": "Printed on {device}",
+  "@printedOk": {
+    "placeholders": {
+      "device": {
+        "type": "String"
+      }
+    }
+  },
+  "printFailed": "Printing failed",
+  "printerSettings": "Printer",
+  "printErrBluetoothOff": "Bluetooth is switched off. Turn it on and try again.",
+  "printErrPermission": "The app may not use Bluetooth. Allow Bluetooth (nearby devices) in the phone settings.",
+  "printErrNoPrinter": "No printer chosen. Choose one in Settings > Printer.",
+  "printErrOutOfRange": "The printer is out of range or switched off.",
+  "printErrConnect": "Could not connect to the printer. Check that it is on, paired and close.",
+  "printErrWrite": "The connection to the printer was lost while printing.",
+  "printErrPaper": "The printer is out of paper.",
+  "printErrUnsupported": "This device cannot print over Bluetooth. Use Share instead.",
+  "printErrUnknown": "Printing failed. Try again or share the receipt.",
+  "noPrinterChosen": "No printer chosen",
+  "printerConnected": "Connected",
+  "printerNotConnected": "Not connected",
+  "printerReady": "The printer is ready.",
+  "testPrint": "Test print",
+  "testPrintSent": "Test page sent to the printer.",
+  "removePrinter": "Remove printer",
+  "paperWidth": "Paper",
+  "paper58": "58 mm (2 inch)",
+  "paper80": "80 mm (3 inch)",
+  "printMode": "Print mode",
+  "printModeRaster": "Image (Arabic and logo)",
+  "printModeText": "Text (fastest)",
+  "printModeRasterHint": "The receipt is drawn as an image: Arabic, the logo and the QR code print correctly. A little slower.",
+  "printModeTextHint": "Plain printer text, Latin letters only. Fastest, no logo, no Arabic.",
+  "copies": "Copies",
+  "autoPrintAfterSale": "Print after each sale",
+  "autoPrintHint": "Prints at once when a printer is set up.",
+  "openCashDrawer": "Open the cash drawer",
+  "availablePrinters": "Printers",
+  "scanForPrinters": "Search",
+  "noPrintersFound": "No printer found. Pair it in the phone's Bluetooth settings first, then search again.",
+  "printerHintAndroid": "Android lists the printers paired in the phone's Bluetooth settings (classic Bluetooth, the type almost all portable printers use). Pair the printer there first.",
+  "printerHintIos": "iPhone can only talk to Bluetooth Low Energy (BLE) printers. Most portable ESC/POS printers use classic Bluetooth and cannot be used from an iPhone: use a BLE model, or share the receipt as PDF.",
+  "fakePrinter": "Fake printer (debug)",
+  "printingSection": "Printing",
+  "newCustomer": "New customer",
+  "customerCreatedLocally": "Customer saved. It will be sent to the server.",
+  "shopLocationCaptured": "Shop position captured",
+  "shopPhoto": "Photo of the shop",
+  "newCustomerCashOnlyHint": "New customers start as cash only and are approved by your supervisor.",
+  "opVisitStart": "Visit start",
+  "opVisitEnd": "Visit end",
+  "opVanSale": "Van sale",
+  "opBooking": "Order booking",
+  "opReturn": "Return",
+  "opPayment": "Payment",
+  "opLoadAccept": "Load acceptance",
+  "opSettlement": "Settlement",
+  "opCustomerCreate": "New customer",
+  "codePeriodClosed": "The accounting period is closed.",
+  "codeSettlementClosed": "The day was already settled.",
+  "discardConfirm": "Discard this item?",
+  "discardHappenedTitle": "This already happened",
+  "discardHappenedMessage": "Discarding removes its effect on stock, balance and cash on this phone, but the goods or money are already with the customer. Only discard when your supervisor told you to.",
+  "discardUnderstand": "I understand, discard it"
+}
